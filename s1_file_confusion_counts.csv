@@ -1,0 +1,17 @@
+sheet,Industry,Feature_Count,True_Label,Predicted_Label,rows
+Fig.1,,,Negative,Negative,295
+Fig.1,,,Negative,Positive,13
+Fig.1,,,Positive,Negative,18
+Fig.1,,,Positive,Positive,82
+Fig.2,Manufacturing,5,Negative,Negative,284
+Fig.2,Manufacturing,5,Negative,Positive,19
+Fig.2,Manufacturing,5,Positive,Negative,29
+Fig.2,Manufacturing,5,Positive,Positive,76
+Fig.3,Service,14,Negative,Negative,392
+Fig.3,Service,14,Negative,Positive,16
+Fig.3,Service,14,Positive,Negative,19
+Fig.3,Service,14,Positive,Positive,135
+Fig.4,Service,6,Negative,Negative,382
+Fig.4,Service,6,Negative,Positive,22
+Fig.4,Service,6,Positive,Negative,31
+Fig.4,Service,6,Positive,Positive,127

@@ -1,0 +1,9 @@
+block,index,location,published,rule,generated,diff,claimed
+F1B1,0,"Table 2, row 8, column 5",95.164,round,95.16197520691998,2.02e-03,1
+F1B1,1,"Table 2, row 9, column 5",91.586,round,91.58802479308002,-2.02e-03,1
+F1B1,2,"Table 2, row 10, column 5",67.832,round,67.83235198917596,-3.52e-04,1
+F1B1,3,"Table 2, row 11, column 5",93.751,round,93.75191065283363,-9.11e-04,1
+F1B1,4,"Table 2, row 12, column 5",27.079,round,27.077209491299087,1.79e-03,1
+F1B1,5,"Table 2, row 13, column 5",35.679,round,35.67697520691998,2.02e-03,1
+F1B1,6,"Table 2, row 14, column 5",23.618,round,23.615776341562167,2.22e-03,0
+F1B1,7,"Table 2, row 15, column 5",46.026,round,46.02541873123137,5.81e-04,1

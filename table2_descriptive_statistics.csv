@@ -1,0 +1,15 @@
+row,Variable,Mean,Std,Min,Max
+1,Operating Revenue (AR),43.121,17.453,12.155,73.002
+2,Profit Margin (PM),23.895,7.432,3.419,44.937
+3,Tax Burden Ratio (TBR),32.184,11.214,1.316,61.605
+4,Current Ratio (CR),41.019,2.743,18.978,63.737
+5,Debt-to-Asset Ratio (DAR),26.672,17.978,19.313,34.788
+6,Filing Frequency (FF),57.328,20.718,16.174,97.567
+7,Tax Audit Frequency (TIF),47.803,22.868,1.962,95.164
+8,Audit Issue Amount (IIA),53.159,22.243,13.688,91.586
+9,Quarterly Tax Burden Volatility (QTB),38.862,15.359,8.809,67.832
+10,Quarterly Profit Volatility (QPV),48.145,22.731,2.457,93.751
+11,Revenue Growth Rate (RGR),17.545,4.085,9.909,27.079
+12,Registered Capital (RC),17.251,6.459,0.697,35.679
+13,Number of Employees (NE),20.531,1.484,18.187,23.618
+14,Years Since Establishment (FA),26.421,10.269,5.183,46.026

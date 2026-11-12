@@ -1,0 +1,9 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_t2_numpy_legacy_42,0,"Table 2, row 8, column 5",95.164,95.164,0.0005000000005,round,0.007154600000000001,1,
+F1B1,rng_t2_numpy_legacy_42,1,"Table 2, row 9, column 5",91.586,91.586,0.0005000000005,round,0.007154600000000001,1,
+F1B1,rng_t2_numpy_legacy_42,2,"Table 2, row 10, column 5",67.832,67.832,0.0005000000005,round,0.007154600000000001,1,
+F1B1,rng_t2_numpy_legacy_42,3,"Table 2, row 11, column 5",93.751,93.751,0.0005000000005,round,0.007154600000000001,1,
+F1B1,rng_t2_numpy_legacy_42,4,"Table 2, row 12, column 5",27.079,27.079,0.0005000000005,round,0.007154600000000001,1,
+F1B1,rng_t2_numpy_legacy_42,5,"Table 2, row 13, column 5",35.679,35.679,0.0005000000005,round,0.007154600000000001,1,
+F1B1,rng_t2_numpy_legacy_42,6,"Table 2, row 14, column 5",23.618,23.618,0.0005000000005,round,0.007154600000000001,0,held at the column's bound (clipped)
+F1B1,rng_t2_numpy_legacy_42,7,"Table 2, row 15, column 5",46.026,46.026,0.0005000000005,round,0.007154600000000001,1,
