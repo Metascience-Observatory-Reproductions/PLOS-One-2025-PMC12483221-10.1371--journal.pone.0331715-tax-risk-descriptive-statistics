@@ -77,7 +77,6 @@ The screen found only rows 7–14 of Max, as one block at draws 52–59, and fit
 above the generated value, and they pulled the fit off the round values. With the round map
 `20 + 80 * draw`, 6 of the 8 rows reproduce (`checks.py`, item 3). The screen missed rows 1–6,
 which sit at draws 45–50, because draw 51 (the unprinted 7th value) breaks the run. The same gap
-and three misses hid the Min column. The kit in `rngdetect_replay_kit/` keeps the screen's map,
 so it still reports 1 of 7 and exits non-zero; this repository's `replay.py` supersedes it.
 
 ## Published vs generated values
@@ -237,7 +236,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-cd rngdetect_replay_kit; python replay.py; octave --no-gui --quiet replay.m   # reports 1 of 7, exits 1
+cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "This research was supported by the Basic Science Center of the National Natural Science Foundation of China: Theory and Application of Resource and Environment Management in the Digital Economy Era (Grant No. 72088101). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
